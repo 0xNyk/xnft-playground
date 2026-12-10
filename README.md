@@ -46,3 +46,7 @@ yarn start
 ```
 
 Once everything looks good head over to [xnft.gg](https://www.xnft.gg) to publish your xNFT!
+
+## License
+
+The [MIT License](LICENSE) applies to original contributions to xnft-playground. The existing quickstart comes from [Coral’s xnft-quickstart](https://github.com/coral-xyz/xnft-quickstart/tree/945fdaf085c6fd4f90e94b1248b615581587d5a5). Upstream material is outside the scope of this MIT grant.
